@@ -11,8 +11,6 @@ gh api 'repos/AdguardTeam/AdGuardHome/releases?per_page=100' --jq '.[] | select(
 curl -fsS https://hub.docker.com/v2/repositories/adguard/adguardhome/tags/<tag> | jq -r '[.images[].architecture] | unique | join(" ")'   # must include amd64 and arm64
 ```
 
-The **Check upstream** workflow runs this every Monday and opens an issue when a newer stable release exists, saying whether its image is on Docker Hub for both architectures. GitHub pauses scheduled workflows in a public repository after 60 days without activity; re-enable it from the repository's **Actions** tab.
-
 ## Applying the bump
 
 1. Set `dockerTag` to `adguard/adguardhome:vX.Y.Z` in `startos/manifest/index.ts`.
