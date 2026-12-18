@@ -12,7 +12,7 @@ export const current = VersionInfo.of({
     pl_PL:
       'Aktualizacja do AdGuard Home 1.0.2, wydanie bezpieczeństwa i stabilności naprawiające możliwą panikę. Zobacz [informacje o wydaniu upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2).',
     fr_FR:
-      "Mise à jour vers AdGuard Home 1.0.2, une version de sécurité et de stabilité qui corrige une panique possible. Consultez les [notes de version upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2).",
+      'Mise à jour vers AdGuard Home 1.0.2, une version de sécurité et de stabilité qui corrige une panique possible. Consultez les [notes de version upstream](https://github.com/AdguardTeam/AdGuardHome/releases/tag/v1.0.2).',
   },
   migrations: {
     up: async ({ effects }) => {},
